@@ -31,6 +31,8 @@ def add_to_json(type, category, amount, description):
     with open(TRANSACTION_FILE, "w") as file:
         json.dump(data, file, indent=4)
 
+    print(f"\n{type.capitalize()} added successfully.\n")
+
 #==============================================================================================
 
 def add_expense():
@@ -51,8 +53,6 @@ def add_expense():
     description = str(input("Enter a description : "))
 
     add_to_json("EXPENSE", category, amount, description)
-
-    print("\nExpense added successfully.\n")
 
 
 #==============================================================================================
@@ -77,14 +77,3 @@ def add_income():
 
     add_to_json("INCOME", category, amount, description)
 
-    print("\nIncome added successfully.\n")
-
-add_income()
-
-
-# {
-#                     "category": "Food",
-#                     "amount": 450,
-#                     "date": "2026-12-12",
-#                     "description": "Dinner with friends"
-#                 }
