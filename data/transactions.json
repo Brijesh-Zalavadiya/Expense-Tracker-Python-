@@ -1,17 +1,10 @@
 [
     {
-        "id": 0,
-        "name":"Brijesh",
-        "transactions":{
-            "INCOME":[],
-            "EXPENSE":[
-                {
-                    "id": 1,
-                    "category": "Food",
-                    "amount": 450,
-                    "date": "2026-12-12",
-                    "description": "Dinner with friends"
-                }
+        "name": "Brijesh",
+        "transactions": {
+            "INCOME": [
+            ],
+            "EXPENSE": [
             ]
         }
     }
