@@ -1,0 +1,13 @@
+[
+    {
+        "ExpenseCategory": [
+            "Breakfast",
+            "Lunch",
+            "Dinner",
+            "Electricity",
+            "Grocerry",
+            "Laundary"
+        ],
+        "IncomeCategory": ["Freelancing", "Buisness", "Investment", "Salary"]
+    }
+]
