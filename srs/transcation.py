@@ -31,7 +31,7 @@ def add_to_json(type, category, amount, description):
     with open(TRANSACTION_FILE, "w") as file:
         json.dump(data, file, indent=4)
 
-    print(f"\n{type.capitalize()} added successfully.\n")
+    print(f"\n==== {type.capitalize()} added successfully. ====\n")
 
 #==============================================================================================
 
