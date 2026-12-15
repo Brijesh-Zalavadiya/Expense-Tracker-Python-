@@ -44,5 +44,3 @@ def view_transactions():
             print(f"{index:<5}{item["category"]:<15}{item['amount']:<10}{item['date']:<15}{item['description']:<20}")
 
     print("\n=========================================\n")
-
-view_transactions()

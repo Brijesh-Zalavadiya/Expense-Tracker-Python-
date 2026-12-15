@@ -1,4 +1,5 @@
 import transcation
+import view
 
 print("==========================")
 print("     Expense Tracker      ")
@@ -24,7 +25,7 @@ while True:
     elif choice == 2:
         transcation.add_expense()
     elif choice == 3:
-        print("You selected view transaction.")
+        view.view_transactions()
     elif choice == 4:
         print("You selected view balance.")
     elif choice == 0:
